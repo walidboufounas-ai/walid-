@@ -32,3 +32,13 @@ a:hover {
     background-color: #dbe9ff;
     transform: scale(1.05);
 }
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+  }
+
+  section {
+    padding: 20px;
+  }
+}
